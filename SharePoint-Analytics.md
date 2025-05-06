@@ -1,7 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Thanks! I’ll research the current landscape of enterprise-grade analytics solutions for SharePoint Online. This will include a comparison of Microsoft’s built-in analytics (SharePoint and Microsoft 365), as well as leading third-party enterprise tools. I’ll cover strengths and weaknesses, core features like content engagement tracking and user journey insights, and highlight which tools support integrations for visualization or personalization use cases.</p>
-<p>I’ll let you know once it’s ready for review.</p>
 
 <h1>Enterprise-Grade Analytics Tools for SharePoint Online</h1>
 <h2>Introduction</h2>
